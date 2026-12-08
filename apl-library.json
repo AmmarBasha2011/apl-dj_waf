@@ -1,0 +1,20 @@
+{
+  "name": "dj_waf",
+  "package": "dj-waf",
+  "version": "1.0.0",
+  "title": "مكتبة dj_waf للغة APL",
+  "description": "مكتبة dj_waf للغة APL. كلمات عربية للغة APL تلف حزمة dj_waf.",
+  "entry": "dj_waf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dj-waf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dj_waf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dj_waf"
+}
